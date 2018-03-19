@@ -1,7 +1,5 @@
-TensorFlow Java API is a new opportunity to use TensorFlow from Java applications. 
-On the [official TensorFlow site](https://www.tensorflow.org/install/install_java) you can find a description about the
-Java API usage with Maven using an Inception model. This sample shows you how to use TensorFlow from Java programs using Gradle as build and 
-dependency management tool. In my sample code I used the YOLO vesion 2 to detect and classify objects.
+This example project shows you how to use TensorFlow from Java programs using Gradle as build and dependency management tool. TensorFlow Java API is a new opportunity to use TensorFlow from Java applications. 
+On the [official TensorFlow site](https://www.tensorflow.org/install/install_java) you can find a description about the Java API usage with Maven using an Inception model.  In my sample code I used the YOLO vesion 2 to detect and classify objects.
 
 ### How it works?
 
@@ -26,6 +24,9 @@ dependency management tool. In my sample code I used the YOLO vesion 2 to detect
 
 ### Compile and run
 
+##### Clone the git repository
+Clone the git repository form the following address: [TensorFlow Java example](https://github.com/szaza/tensorflow-java-yolo).
+
 ##### Download frozen graphs
 Before compiling the application you have to create/download some graph definition files. To try out the application you
 can use my frozen graphs, which are trained to the Pascal VOC data set with 20 classes. You can download them from my
@@ -48,9 +49,6 @@ The output is printed out with the LogBack logging framework so, it looks like:
 `INFO  edu.ml.tensorflow.ObjectDetector - Object: cow - confidence: 0.8864294` <br/>
 `INFO  edu.ml.tensorflow.ObjectDetector - Object: bird - confidence: 0.64604723`
 
-##### Note
-If you would like to create a client-server architecture with Spring Framework check this project: [TensorFlow Java tutorial with Spring](https://github.com/szaza/tensorflow-java-examples-spring).
-
 ##### FAQ
 Is it much slower than the TensorFlow Python or TensorFlow C++ API? <br/>
    No, because it communicates through Java Native Interface (JNI)
@@ -66,3 +64,7 @@ Is it much slower than the TensorFlow Python or TensorFlow C++ API? <br/>
   </tr>
 </table>
 Hopefully, one day...
+
+##### Further projects
+If you would like to create a client-server architecture with Spring Framework check this project: [TensorFlow Java tutorial with Spring](https://github.com/szaza/tensorflow-java-examples-spring).
+In case if you would like to run real time object detection system on android devices, please check the following project: [Real time object detection on Android](https://github.com/szaza/android-yolo-v2).
