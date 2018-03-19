@@ -7,7 +7,7 @@ dependency management tool. In my sample code I used the YOLO vesion 2 to detect
 
 <table>
   <tr>
-    <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/src/main/resources/image/cow-and-bird.jpg" title="tensorflow java api cow and bird" alt="tensorflow java example cow and bird" width="500"/></td>
+    <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/src/main/resources/image/cow-and-bird.jpg" title="tensorflow java example cow and bird" alt="tensorflow java example cow and bird" width="500"/></td>
     <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/sample/cow-and-bird.jpg" title="tensorflow java sample" alt="tensorflow java sample" width="500"/></td>
   </tr>
   <tr>
@@ -15,7 +15,7 @@ dependency management tool. In my sample code I used the YOLO vesion 2 to detect
     <td>Bird and cow detected by YOLO using TensorFlow Java API</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/src/main/resources/image/eagle.jpg" title="tensorflow yolo java eagle" alt="tensorflow yolo java eagle" width="500"/></td>
+    <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/src/main/resources/image/eagle.jpg" title="tensorflow java yolo eagle" alt="tensorflow java yolo eagle" width="500"/></td>
     <td><img src="https://github.com/szaza/tensorflow-java-yolo/blob/master/sample/eagle.jpg" title="tensoflow java yolo sample" alt="java tensorflow yolo sample" width="500"/></td>
   </tr>
   <tr>
