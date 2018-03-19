@@ -1,4 +1,3 @@
-#Tensorflow Java example
 TensorFlow Java API is a new opportunity to use TensorFlow from Java applications. 
 On the [official TensorFlow site](https://www.tensorflow.org/install/install_java) you can find a description about the
 Java API usage with Maven using an Inception model. This sample shows you how to use TensorFlow from Java programs using Gradle as build and 
