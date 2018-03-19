@@ -1,1 +1,1 @@
-Welcome to the tensorflow-java-yolo wiki!
+This example software was created as a guide to present an example usage for the TensorFlow Java API. For more information please visit this page: [Tensorflow Java Example](https://github.com/szaza/tensorflow-java-yolo/wiki/TensorFlow-Java-example).
